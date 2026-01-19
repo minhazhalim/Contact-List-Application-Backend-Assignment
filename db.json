@@ -1,0 +1,60 @@
+{
+  "contacts": [
+    {
+      "id": "1",
+      "firstName": "Alfred",
+      "lastName": "Kuhlman",
+      "email": "alfred@test.com",
+      "phone": "98989898",
+      "address": "123 Main Street, City"
+    },
+    {
+      "id": "2",
+      "firstName": "Frederick",
+      "lastName": "Jerde",
+      "email": "frederick@test.com",
+      "phone": "54545454",
+      "address": "456 Oak Avenue, Town"
+    },
+    {
+      "id": "3",
+      "firstName": "Joannie",
+      "lastName": "McLaughlin",
+      "email": "joannie@test.com",
+      "phone": "75757575",
+      "address": "789 Pine Boulevard, Village"
+    },
+    {
+      "id": "4",
+      "firstName": "Odie",
+      "lastName": "Koss",
+      "email": "odie@test.com",
+      "phone": "64646464",
+      "address": "321 Elm Street, County"
+    },
+    {
+      "id": "5",
+      "firstName": "Edna",
+      "lastName": "Ondricka",
+      "email": "edna@test.com",
+      "phone": "58595858",
+      "address": "654 Maple Drive, State"
+    },
+    {
+      "id": "b194",
+      "firstName": "Minhaz Halim",
+      "lastName": "Zim",
+      "email": "mhzim93@gmail.com",
+      "phone": "01961227611",
+      "address": "House#154(astha), Road#4, Mohammadia Housing Society\nMohammadia Housing Society"
+    },
+    {
+      "id": "71f4",
+      "firstName": "Tanzina Halim",
+      "lastName": "Mim",
+      "email": "thmin93@gmail.com",
+      "phone": "01818262338",
+      "address": "Mirpur-1, Mazar Road, Sheltech Bithika Apartment"
+    }
+  ]
+}
